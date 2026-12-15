@@ -1,4 +1,4 @@
-# Cybersecurity, Personal Data, and Smart Devices
+# 1.1 The World of Cybersecurity
 
 ## What Is Cybersecurity?
 
@@ -17,15 +17,15 @@ Cybersecurity protects individuals, organizations, and governments from digital 
 | Type | Examples |
 |---|---|
 | Offline identity | Name, age, address, personal details |
-| Online identity | Username, email address, passwords |
+| Online identity | Username, email address, password |
 
-## Username Safety
+## What to Remember for Your Username
 
-When you choose a username, follow these rules:
+Follow these rules when you choose a username:
 
 - Do not use your full name, address, or phone number
 - Do not use your email address as your username
-- Do not reuse the same username and password on different sites, especially financial accounts
+- Do not use the same username and password on different sites, especially financial accounts
 - Do not build a password from a series of numbers or text that appears in your username
 
 ## Your Data: Personal Data
@@ -36,9 +36,9 @@ Personal data identifies you. Some of it describes your basic identity, and some
 |---|---|
 | Basic identity | Name, Social Security number, driver license number, date and place of birth, mother's maiden name |
 | Personal messages | Pictures and messages you exchange with friends and family |
-| Health | Electronic Health Records (EHRs)/clinical data, fitness tracker data |
-| Education | Individualized Education Program (IEP) records, academic records and achievements, contact info and attendance records, special education data |
-| Financial | Income and expenditure records, tax records (paycheck, credit card statement, ratings, bank details) |
+| Health | Electronic Health Records (EHRs)/clinical data: blood pressure, eyesight, height and weight, past medication and surgeries; fitness tracker data |
+| Education | Individualized Education Program (IEP) records: academic records and achievements, contact info and attendance records, special education data |
+| Financial | Income and expenditure records; tax records (paycheck, credit card statement, ratings, bank details) |
 
 ## How Data Is Shared
 
@@ -58,16 +58,16 @@ Criminals use your personal data to impersonate you.
 
 - Criminals fake your identity by using your data online
 - Example: In 2015, hackers broke into approximately 10,000 American Airlines accounts using stolen login credentials
-- Criminals use your medical insurance to commit fraud and send spam
-- Criminals use your bank information to file fake taxes and apply for fake loans
+- Criminals use your medical insurance to commit fraud and send spam, causing financial loss and a fake or manipulated medical history
+- Criminals use your bank information to file fake taxes and apply for fake loans, which can lead to legal cases
 
-## Online Data
+## Online Data Holders
 
 | Source | What It Collects | What It Does With the Data |
 |---|---|---|
 | Internet Service Provider (ISP) | Online activity | Sells it to advertisers |
 | Advertisers | Shopping habits | Run targeted advertising and support government surveillance |
-| Search engines and social media | Phone number, geolocation, religious beliefs | Build detailed profiles |
+| Search engines and social media | Phone number, geolocation, religious beliefs | Build a specific narrative push |
 | Websites | Cookies | Track your online activities |
 
 Every online action and shared detail can add to a profile about you.
