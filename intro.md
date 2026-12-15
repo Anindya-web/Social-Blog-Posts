@@ -32,6 +32,29 @@ Follow these rules when you choose a username:
 
 Personal data identifies you. Some of it describes your basic identity, and some of it reveals sensitive health, education, or financial details.
 
+
+| Category | Examples |
+|---|---|
+| Basic identity | - Name
+                   - Social Security number
+                   - Driver license number 
+                   - Date and place of birth
+                   - Mother's maiden name |
+| Personal messages | - Pictures and messages you exchange with friends and family |
+| Health | - Electronic Health Records (EHRs)/clinical data: 
+            - Blood Pressure, 
+            - Eyesight, 
+            - Height and weight
+            - Past medication and surgeries; fitness tracker data |
+| Education | Individualized Education Program (IEP) records: academic records and achievements, contact info and attendance records, special education data |
+| Financial | Income and expenditure records; tax records (paycheck, credit card statement, ratings, bank details) |
+
+
+
+
+
+
+
 ## Basic Identity 
   - Name
   - Social Security number
